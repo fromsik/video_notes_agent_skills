@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# Video processing scratch / artifacts
+.video-work/
+*.mp4
+*.mkv
+*.webm
+*.wav
+*.mp3
+
+# Secrets & local env
+.env
+.env.*
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
